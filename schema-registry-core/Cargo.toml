@@ -1,5 +1,5 @@
 [package]
-name = "schema-registry-core"
+name = "schema-registry-async-core"
 version.workspace = true
 edition.workspace = true
 license.workspace = true

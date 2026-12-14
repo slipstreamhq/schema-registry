@@ -3,7 +3,7 @@
 > [!WARNING]
 > **NB: Beta software — use with caution.** This crate is in beta and under active development; public APIs and interfaces may change without further notice prior to `1.0`.
 
-Pure-Rust, runtime-agnostic Confluent / Redpanda / Apicurio **Schema Registry** client and wire framing library (`schema-registry-core`) — `#![forbid(unsafe_code)]`, zero async runtime dependency, zero HTTP client lock-in.
+Pure-Rust, runtime-agnostic Confluent / Redpanda / Apicurio **Schema Registry** client and wire framing library (`schema-registry-async-core`) — `#![forbid(unsafe_code)]`, zero async runtime dependency, zero HTTP client lock-in.
 
 Bring any HTTP client (Glommio `glommio-http-client`, Tokio/`reqwest`, blocking `ureq`, or a deterministic test mock) via the 1-method [`SchemaRegistryHttpClient`] trait.
 
