@@ -1,0 +1,21 @@
+[package]
+name = "schema-registry-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Pure-Rust, runtime-agnostic Confluent/Redpanda Schema Registry client and Avro/JSON/Protobuf wire framing."
+readme = "../README.md"
+keywords = ["kafka", "schema-registry", "avro", "protobuf", "redpanda"]
+categories = ["encoding", "network-programming", "asynchronous"]
+
+[dependencies]
+bytes = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+zeroize = "1"
+
+[dev-dependencies]
+futures-lite = "2"
